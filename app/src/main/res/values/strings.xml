@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SimpleTodoApp</string>
+    <string name="sample_todo">Todo Item</string>
+    <string name="delete_todo">Delete Todo</string>
+</resources>
